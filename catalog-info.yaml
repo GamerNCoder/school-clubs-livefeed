@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: arnav-collegeapp
+  title: Arnav CollegeApp
+  description: Arnav CollegeApp — grouped in Backstage for ops visibility
+  annotations:
+    github.com/project-slug: GamerNCoder/school-clubs-livefeed
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:rastogiventuresllc
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: school-clubs-livefeed
+  description: School Clubs Livefeed — announcements with moderation queue (Vite/React)
+  annotations:
+    github.com/project-slug: GamerNCoder/school-clubs-livefeed
+    backstage.io/techdocs-ref: dir:.
+  tags:
+  - collegeapp
+  - vite
+  - react
+  links:
+  - url: https://github.com/GamerNCoder/school-clubs-livefeed
+    title: GitHub
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:rastogiventuresllc
+  system: arnav-collegeapp
